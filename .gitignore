@@ -1,0 +1,81 @@
+# This .gitignore file is tailored for Unity projects.
+# See also https://github.com/github/gitignore/blob/main/Unity.gitignore
+
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+
+# Asset meta data should only be ignored when the corresponding asset is also ignored
+*.pidb
+*.suo
+*.user
+*.userprefs
+*.csproj
+*.unityproj
+*.sln
+*.sln.docstates
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb
+*.booproj
+*.svd
+*.pdb
+
+# Unity generated files
+*.unityproj
+*.pidb
+*.suo
+*.userprefs
+*.user
+*.userosscache
+*.sln*.cache
+*.csproj
+*.dll
+*.exe
+*.apk
+*.bundle
+
+# Unity3D generated meta files
+*.pidb.meta
+*.pdb.meta
+
+# Builds
+*.apk
+*.unitypackage
+
+# Crashlytics
+crashlytics-build.properties
+
+# Persistent / local settings
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]serSettings/
+/[Pp]ackages/manifest.json
+/[Pp]ackages/packages-lock.json
+
+# Visual Studio cache directory
+.vscode/
+.vs/
+
+# OS generated files
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Archives and executable builds
+"go Game"/
+"go Game.rar"
